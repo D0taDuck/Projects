@@ -2,6 +2,12 @@
 
 I've always enjoyed understanding how systems work. Many of the projects below started as simple questions that eventually turned into experiments, simulations, or analytical studies. While these projects span different topics, they all share a common goal: exploring complex systems and understanding the mechanisms behind them.
 
+# The Exploring Duck
+
+I own and operate The Exploring Duck, a Shopify store where I sell 3D-printed toys and craft kits online and at local events. I design and test products, manage listings and inventory, and schedule production across two printers. Feedback from customers at events helps me decide what to change and what to make next.
+
+[Visit The Exploring Duck](https://theexploringduck.com)
+
 # Quantum Simulator
 
 After developing an interest in quantum computing, I wanted a better understanding of how quantum gates, probability, and state changes interact within a quantum system. To explore these concepts, I developed a quantum computing simulator that models fundamental quantum operations and allows experimentation with different gate configurations and probabilistic outcomes.
